@@ -2,8 +2,7 @@
 
 Explore and summarise organisational data in Adapt Lumia with Claude. This plugin
 bundles the Lumia skill and a remote MCP connector. Available information and
-features depend on your account and organisation permissions. Authorised Nimbus
-users can also review account risk and billing tiers.
+features depend on your account and organisation permissions.
 
 ## Setup and authentication
 
@@ -36,16 +35,21 @@ The connector provides read-only access and does not change Lumia records.
 This package contains Markdown guidance, a logo and connector configuration.
 It does not bundle a local server, executable scripts or dependencies to install.
 
-Read the [Adapt privacy policy](https://theadaptway.com/privacy-policy) and
-[terms of service](https://theadaptway.com/terms/).
+Privacy policy: [https://theadaptway.com/privacy/](https://theadaptway.com/privacy/)
+
+Terms of service: [https://theadaptway.com/terms/](https://theadaptway.com/terms/)
 
 ## Troubleshooting and support
 
 If connection or authentication fails, confirm that your Claude client supports
 the plugin and that you are signing in to the package's environment. Reconnect
 the connector if necessary. For missing data, check your account's organisation
-access and feature permissions. Contact [Adapt support](https://support.theadaptway.com)
-with the operation and error message, without sharing passwords or access tokens.
+access and feature permissions. For help, select the chat icon in the bottom-right
+corner of the Lumia platform or email [connect@theadaptway.com](mailto:connect@theadaptway.com).
+See [How to contact Adapt support](https://support.theadaptway.com/platform-context/how-to-contact-adapt-support)
+for all contact options. Include a brief description of the issue, what you were
+trying to do, and any relevant error messages or screenshots, without sharing
+passwords or access tokens.
 
 ## License
 

@@ -2,8 +2,8 @@
     "name": "adapt-lumia",
     "displayName": "Adapt Lumia",
     "homepage": "https://lumia.theadaptway.com",
-    "version": "0.1.4",
-    "description": "Explore and summarise organisational data in Adapt Lumia, including culture, stewardship, objectives and leadership; answer reporting questions; analyse employee engagement and culture with Preset Prompts; and search Adapt guidance. Authorised Nimbus users can also review account risk and billing tiers. Read-only; availability depends on your account permissions.",
+    "version": "0.1.5",
+    "description": "Explore and summarise organisational data in Adapt Lumia, including culture, stewardship, objectives and leadership; answer reporting questions; analyse employee engagement and culture with Preset Prompts; and search Adapt guidance. Read-only; availability depends on your account permissions.",
     "keywords": [
         "business-operations",
         "organisational-data",
@@ -11,8 +11,6 @@
         "employee-engagement",
         "culture",
         "preset-prompts",
-        "account-risk",
-        "billing-tier-review",
         "support-documentation"
     ],
     "author": {
