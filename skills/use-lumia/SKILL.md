@@ -1,6 +1,6 @@
 ---
 name: use-lumia
-description: Use connected Adapt Lumia MCP tools to find workspace information, explain features, answer reporting questions or work with Preset Prompts.
+description: Use connected Adapt Lumia MCP tools to explore organisational data, explain features, answer reporting questions, work with Preset Prompts or manage people, actions, action comments and meetings.
 ---
 
 # Use Lumia

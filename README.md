@@ -1,6 +1,7 @@
 # Adapt Lumia
 
-Explore and summarise organisational data in Adapt Lumia with Claude. This plugin
+Explore organisational data and manage people, actions, action comments and meetings
+in Adapt Lumia with Claude. This plugin
 bundles the Lumia skill and a remote MCP connector. Available information and
 features depend on your account and organisation permissions.
 
@@ -21,6 +22,10 @@ features. Credentials and tokens are not bundled with this plugin.
 - Summarise our objectives this quarter.
 - How does Career Valuation work?
 - Run the culture sentiment Preset Prompt.
+- Add these people to our organisation.
+- Update an action's due date and add a comment.
+- Create a team meeting from our agenda template.
+- Update our meeting's agenda, minutes and decisions.
 
 See [workflow examples](skills/use-lumia/references/workflows.md) for more requests.
 
@@ -30,7 +35,16 @@ Claude sends tool requests and their parameters to the configured Lumia MCP
 server. The server returns permitted organisational records, reports, support
 guidance and requested Preset Prompt material to Claude for your task. Returned
 records may include personal information where your permissions allow it.
-The connector provides read-only access and does not change Lumia records.
+Choose read-only access (`mcp:read`) or read and write access
+(`mcp:read mcp:write`) during consent, from the permissions requested by your client.
+Read access is required to connect; Write is the only optional consent checkbox. Read access enables queries and
+reports. Write access enables adding, updating and deactivating people, including
+changing login emails and positions, and creating, editing or deleting actions,
+action comments and meetings, including agendas, minutes, decisions, attendees,
+status and action links, within your existing permissions. Follow the connected
+tools' preparation, preview and confirmation workflow before making changes.
+Requested write access is checked by default; you can untick it. Existing
+connections using the old `mcp` scope must reconnect and consent to the new scopes. Clients requesting writes must request both scopes.
 
 This package contains Markdown guidance, a logo and connector configuration.
 It does not bundle a local server, executable scripts or dependencies to install.
