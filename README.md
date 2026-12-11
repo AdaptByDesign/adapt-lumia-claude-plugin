@@ -15,7 +15,6 @@ your organisation's information.
 - Which organisations am I connected to?
 - Summarise our objectives this quarter.
 - How does Career Valuation work?
-- Analyse our culture sentiment with a Preset Prompt.
 - Add these people to our organisation.
 - Update an action's due date and add a comment.
 - Create a team meeting from our agenda template.
@@ -26,9 +25,8 @@ See [workflow examples](skills/use-lumia/references/workflows.md) for more reque
 ## Data access and privacy
 
 Claude sends tool requests and their details to Adapt Lumia. Lumia returns
-organisational records, reports, support guidance and requested Preset Prompt
-material for your task. Results may include personal information within your
-existing permissions.
+organisational records, reports and support guidance for your task. Results may
+include personal information within your existing permissions.
 
 Read access is required for queries and reports. If Claude requests write access,
 you can clear the Write checkbox on the consent screen to connect with read-only

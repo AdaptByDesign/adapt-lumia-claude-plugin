@@ -6,15 +6,14 @@
     "supportUrl": "https://support.theadaptway.com/platform-context/how-to-contact-adapt-support",
     "privacyPolicyUrl": "https://theadaptway.com/privacy/",
     "termsOfServiceUrl": "https://theadaptway.com/terms/",
-    "version": "0.1.7",
-    "description": "Explore organisational data, answer reporting questions, analyse employee engagement and culture with Preset Prompts, and search Adapt guidance. With optional write access and your account permissions, manage people, actions, action comments and meetings. Review and confirm proposed changes before they are applied.",
+    "version": "0.1.9",
+    "description": "Explore organisational data, answer reporting questions and search Adapt guidance. With optional write access and your account permissions, manage people, actions, action comments and meetings. Review and confirm proposed changes before they are applied.",
     "keywords": [
         "business-operations",
         "organisational-data",
         "reporting",
         "employee-engagement",
         "culture",
-        "preset-prompts",
         "support-documentation"
     ],
     "author": {
