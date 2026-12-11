@@ -16,9 +16,9 @@ tools for execution instructions and availability.
 | "How have our Career Valuation results changed over the last year?" | A trend summary with its population, period and evidence limitations stated. |
 | "Explain our latest team assessment results." | A summary connecting the available results to the meaning of the assessment questions. |
 | "Which Preset Prompts can I use?" | An overview of the available analyses and their purpose. |
-| "Run the culture sentiment Preset Prompt." | The selected analysis through the MCP-provided confirmation and preparation workflow. |
+| "Analyse our culture sentiment with a Preset Prompt." | The selected analysis through the MCP-provided confirmation and preparation workflow. |
 | "Add these people to our organisation." | Required onboarding choices collected, a complete proposed batch previewed and confirmed, and each person's outcome explained. |
-| "Change Alex's login email and position." | The intended person and settings resolved, the proposed changes and relevant effects confirmed, and the returned outcome reported. |
+| "Change Alex's login email and position." | The intended person identified, the proposed changes and relevant effects confirmed, and the returned outcome reported. |
 | "Deactivate these people in our organisation." | The intended people resolved, the deactivation scope and effects previewed and confirmed, and each outcome explained. |
 | "Create an action on our team board and add a comment to an existing action." | The board and action resolved, each write previewed and confirmed through the connected tools' workflow, and the resulting actions and comments summarised. |
 | "Update this action's due date and edit its comment." | The selected action and comment resolved, the current and proposed values confirmed, and each returned outcome reported. |
